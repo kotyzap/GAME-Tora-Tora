@@ -8,7 +8,7 @@
 <meta name="author" content="Pavel Kotyza">
 <meta property="og:title" content="Tora Tora · the geisha folding-screen game in 3D">
 <meta property="og:description" content="Watch for her tell, pick your counter, beat four geisha. Three places, world top 10.">
-<meta property="og:image" content="https://kotyzap.github.io/GAME-Tora-Tora/img/kawayuka.jpg">
+<meta property="og:image" content="https://kotyzap.github.io/GAME-Tora-Tora/img/reveal.jpg">
 <meta property="og:url" content="https://kotyzap.github.io/GAME-Tora-Tora/">
 <link rel="canonical" href="https://kotyzap.github.io/GAME-Tora-Tora/">
 <meta name="theme-color" content="#f7f2e8">
@@ -59,6 +59,11 @@ section{padding:48px 0;border-top:1px solid var(--line)}
 .card .num{font-family:var(--display);font-size:40px;line-height:1;color:var(--accent)}
 .phone{justify-self:center;width:min(320px,100%);aspect-ratio:390/844;border-radius:34px;overflow:hidden;border:10px solid #1b1512;box-shadow:var(--shadow);background:#000}
 .phone img{width:100%;height:100%;object-fit:cover}
+.duo{display:flex;gap:18px;justify-content:center;align-items:flex-start}
+.duo figure{margin:0;flex:1 1 0;max-width:250px;text-align:center}
+.duo .phone{width:100%;border-width:8px;border-radius:28px}
+.duo figcaption{font-family:var(--display);font-weight:700;margin-top:10px}
+.duo figure+figure{margin-top:36px}
 .wide{border-radius:14px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
 .shot{margin:0}
 .shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
@@ -91,7 +96,10 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:14px;border-top:1px soli
     </div>
     <p style="font-size:14px;color:var(--muted);margin-top:14px">Phone, tablet or desktop. No install, no account.</p>
   </div>
-  <div class="phone"><img src="img/play.jpg" alt="The game on a phone: the gold folding screen in a tea house, a tiger tail peeking out at its right edge, the tiger, warrior and grandma buttons below"></div>
+  <div class="duo">
+    <figure><div class="phone"><img src="img/win.jpg" alt="You win: your warrior has stepped out with his spear, her tiger wilts, WIN over you, LOSE over her, +3"></div><figcaption>Win · warrior beats tiger</figcaption></figure>
+    <figure><div class="phone"><img src="img/lose.jpg" alt="You lose: your tiger wilts, her warrior stands with his spear, WIN over her, −1"></div><figcaption>Lose · her warrior beats your tiger</figcaption></figure>
+  </div>
 </div>
 
 <section id="game"><div class="wrap two">
@@ -100,7 +108,7 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:14px;border-top:1px soli
     <p>Tora tora (虎拳, “tiger fist”) is a party game played by geiko and maiko with their guests in the tea houses of Kyoto. It is rock, paper, scissors, danced: each player hides behind a byōbu folding screen and comes out on the last beat of the song as one of three figures.</p>
     <p>The warrior is <b>Watōnai</b>, the hero of the kabuki play <i>Kokusen'ya Kassen</i>, who hunts a tiger with his spear. The grandmother is his mother. So the warrior beats the tiger, the tiger beats the grandmother, and the grandmother beats the warrior, because he is her son.</p>
   </div>
-  <figure class="shot wide"><img src="img/kawayuka.jpg" alt="Night on the kawayuka, a summer deck over the river, red lanterns overhead and the gold screen in the middle"></figure>
+  <figure class="shot wide"><img src="img/reveal.jpg" alt="Sunset on the kawayuka deck over the river: both players have stepped out from the gold screen, your warrior wins over her tiger"></figure>
 </div></section>
 
 <section id="play"><div class="wrap two">
@@ -115,7 +123,7 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:14px;border-top:1px soli
     <p>Pick too early and she may read you and switch. Pick after the eighth beat and you are too late. Pick on the last, <b>gold</b> beat for a bonus point. The same figure on both sides means the round is played again.</p>
     <p><b>Phone:</b> tap a pose, or on the scene swipe down for the tiger, up for the warrior, hold for the grandmother. <b>Keyboard:</b> 1 2 3 or ↓ ↑ →, M for sound.</p>
   </div>
-  <div class="phone"><img src="img/menu.jpg" alt="The start screen on a phone: the rules, three places and four times of day to pick from"></div>
+  <div class="phone"><img src="img/play.jpg" alt="Her tell: a tiger tail peeks out at the right edge of the gold screen while the beat runs"></div>
 </div></section>
 
 <section id="geisha"><div class="wrap">

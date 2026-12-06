@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/img/kawayuka.jpg" alt="Tora Tora: the gold folding screen on a summer deck over the river at night, red lanterns overhead" width="100%">
+  <img src="docs/img/reveal.jpg" alt="Tora Tora: on the deck over the river at sunset, your warrior steps out and wins over her tiger" width="100%">
 </p>
 
 <h1 align="center">Tora Tora · 虎拳</h1>
@@ -37,11 +37,13 @@ The grandmother is his mother.
 | **虎 Tiger** | → | 婆 Grandma | a tail at the edge |
 | **婆 Grandma** | → | 武 Warrior (he is her son) | the tap of a cane |
 
-<p align="center">
-  <img src="docs/img/play.jpg" alt="A tiger tail peeks out at the edge of the screen" width="260">
-  &nbsp;&nbsp;
-  <img src="docs/img/menu.jpg" alt="Start screen with the rules, three places and four times of day" width="260">
-</p>
+<table>
+  <tr>
+    <td width="33%"><img src="docs/img/play.jpg" alt="A tiger tail peeks out at the edge of the screen"><br><b>The tell</b><br>a tiger tail at the edge of the screen</td>
+    <td width="33%"><img src="docs/img/win.jpg" alt="Your warrior wins over her tiger"><br><b>Win</b><br>your warrior beats her tiger · +3</td>
+    <td width="33%"><img src="docs/img/lose.jpg" alt="Her warrior wins over your tiger"><br><b>Lose</b><br>her warrior beats your tiger · −1</td>
+  </tr>
+</table>
 
 ## Skill, not luck
 
