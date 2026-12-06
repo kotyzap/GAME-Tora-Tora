@@ -40,8 +40,8 @@ The grandmother is his mother.
 <table>
   <tr>
     <td width="33%"><img src="docs/img/play.jpg" alt="A tiger tail peeks out at the edge of the screen"><br><b>The tell</b><br>a tiger tail at the edge of the screen</td>
-    <td width="33%"><img src="docs/img/win.jpg" alt="Your warrior wins over her tiger"><br><b>Win</b><br>your warrior beats her tiger · +3</td>
-    <td width="33%"><img src="docs/img/lose.jpg" alt="Her warrior wins over your tiger"><br><b>Lose</b><br>her warrior beats your tiger · −1</td>
+    <td width="33%"><img src="docs/img/win.jpg" alt="Your grandmother wins over her warrior"><br><b>Win</b><br>your grandma beats her warrior · +3</td>
+    <td width="33%"><img src="docs/img/lose.jpg" alt="Her tiger wins over your grandmother"><br><b>Lose</b><br>her tiger beats your grandma · −1</td>
   </tr>
 </table>
 
