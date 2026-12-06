@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tora Tora · the geisha folding-screen game in 3D</title>
+<meta name="description" content="Tora Tora (虎拳) – dance behind the golden screen and step out as the warrior, the tiger or the grandmother. The Kyoto tea-house party game as a free 3D browser game at tora.4xs.dev.">
+<meta name="author" content="Pavel Kotyza">
+<meta property="og:title" content="Tora Tora · the geisha folding-screen game in 3D">
+<meta property="og:description" content="Watch for her tell, pick your counter, beat four geisha. Three places, world top 10.">
+<meta property="og:image" content="https://kotyzap.github.io/GAME-Tora-Tora/img/kawayuka.jpg">
+<meta property="og:url" content="https://kotyzap.github.io/GAME-Tora-Tora/">
+<link rel="canonical" href="https://kotyzap.github.io/GAME-Tora-Tora/">
+<meta name="theme-color" content="#f7f2e8">
+<script>
+try{var t=localStorage.getItem('tora-docs-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}
+</script>
+<style>
+:root{
+  --bg:#f7f2e8; --paper:#fffdf8; --ink:#2a1d17; --muted:#6b5a4e; --line:#e3d8c6;
+  --accent:#a8781a; --accent-ink:#fff; --shadow:0 10px 30px rgba(42,29,23,.12);
+  --display:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --body:system-ui,-apple-system,"Segoe UI",Inter,Roboto,sans-serif;
+}
+[data-theme="dark"]{
+  --bg:#15110f; --paper:#1f1a17; --ink:#f3ece0; --muted:#b5a596; --line:#3a312b;
+  --accent:#e6b44a; --shadow:0 10px 30px rgba(0,0,0,.4);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--body);transition:background .2s,color .2s}
+a{color:var(--accent)}
+img{display:block;max-width:100%}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:16px;height:58px}
+.logo{font-family:var(--display);font-weight:700;font-size:20px;color:var(--ink);text-decoration:none}
+.logo span{color:var(--accent);margin-left:6px;font-size:16px}
+nav{margin-left:auto;display:flex;gap:18px}
+nav a{color:var(--muted);text-decoration:none;font-size:15px}
+nav a:hover{color:var(--ink)}
+nav a.navplay{color:var(--accent);font-weight:700}
+#themeBtn{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:99px;padding:6px 14px;font:600 14px var(--body);cursor:pointer;min-height:36px}
+@media (max-width:640px){nav{display:none}#themeBtn{margin-left:auto}}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:56px 0 40px}
+.kicker{font-family:var(--display);font-size:28px;color:var(--accent);letter-spacing:.2em}
+h1{font-family:var(--display);font-size:clamp(40px,6vw,64px);line-height:1.05;margin:10px 0 16px}
+h1 small{display:block;font-size:.45em;color:var(--muted);margin-top:8px}
+h2{font-family:var(--display);font-size:34px;margin:0 0 12px}
+h3{margin:0 0 6px;font-size:18px}
+.lead{font-size:19px;color:var(--muted);max-width:34em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn.ghost{color:var(--accent)}
+section{padding:48px 0;border-top:1px solid var(--line)}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 20px;box-shadow:var(--shadow)}
+.card .num{font-family:var(--display);font-size:40px;line-height:1;color:var(--accent)}
+.phone{justify-self:center;width:min(320px,100%);aspect-ratio:390/844;border-radius:34px;overflow:hidden;border:10px solid #1b1512;box-shadow:var(--shadow);background:#000}
+.phone img{width:100%;height:100%;object-fit:cover}
+.wide{border-radius:14px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.shot{margin:0}
+.shot figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+table{width:100%;border-collapse:collapse}
+td{padding:8px 0;border-top:1px solid var(--line)}
+td:last-child{text-align:right;font-weight:700;white-space:nowrap}
+.grid4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:980px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
+footer{padding:28px 0 40px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+@media (max-width:820px){.hero,.two{grid-template-columns:1fr}.grid3{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#">虎拳<span>Tora Tora</span></a>
+  <nav><a href="#play">How to play</a><a href="#geisha">Geisha</a><a href="#scoring">Scoring</a><a class="navplay" href="https://tora.4xs.dev">Play</a></nav>
+  <button id="themeBtn" type="button">Dark</button>
+</div></header>
+
+<main>
+<div class="wrap hero">
+  <div>
+    <div class="kicker" aria-hidden="true">武 · 虎 · 婆</div>
+    <h1>Tora Tora<small>The geisha party game behind the golden screen</small></h1>
+    <p class="lead">You and the geisha dance behind a gold folding screen while the shamisen plays. On the last beat you both step out: as the warrior, the tiger or the grandmother. Watch for her tell, pick your counter, beat four geisha.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://tora.4xs.dev">遊 Play now · free</a>
+      <a class="btn ghost" href="#play">How to play</a>
+    </div>
+    <p style="font-size:14px;color:var(--muted);margin-top:14px">Phone, tablet or desktop. No install, no account.</p>
+  </div>
+  <div class="phone"><img src="img/play.jpg" alt="The game on a phone: the gold folding screen in a tea house, a tiger tail peeking out at its right edge, the tiger, warrior and grandma buttons below"></div>
+</div>
+
+<section id="game"><div class="wrap two">
+  <div>
+    <h2>The game</h2>
+    <p>Tora tora (虎拳, “tiger fist”) is a party game played by geiko and maiko with their guests in the tea houses of Kyoto. It is rock, paper, scissors, danced: each player hides behind a byōbu folding screen and comes out on the last beat of the song as one of three figures.</p>
+    <p>The warrior is <b>Watōnai</b>, the hero of the kabuki play <i>Kokusen'ya Kassen</i>, who hunts a tiger with his spear. The grandmother is his mother. So the warrior beats the tiger, the tiger beats the grandmother, and the grandmother beats the warrior, because he is her son.</p>
+  </div>
+  <figure class="shot wide"><img src="img/kawayuka.jpg" alt="Night on the kawayuka, a summer deck over the river, red lanterns overhead and the gold screen in the middle"></figure>
+</div></section>
+
+<section id="play"><div class="wrap two">
+  <div>
+    <h2>How to play</h2>
+    <table>
+      <tr><td>武 Warrior beats 虎 tiger</td><td>spear</td></tr>
+      <tr><td>虎 Tiger beats 婆 grandma</td><td>tail</td></tr>
+      <tr><td>婆 Grandma beats 武 warrior</td><td>cane</td></tr>
+    </table>
+    <p style="margin-top:16px">The song is eight beats. Behind the screen, her pose gives itself away: a <b>spear tip</b> over the top, a <b>tiger tail</b> at the edge, the <b>tap of a cane</b> at its foot. Pick the figure that beats it.</p>
+    <p>Pick too early and she may read you and switch. Pick after the eighth beat and you are too late. Pick on the last, <b>gold</b> beat for a bonus point. The same figure on both sides means the round is played again.</p>
+    <p><b>Phone:</b> tap a pose, or on the scene swipe down for the tiger, up for the warrior, hold for the grandmother. <b>Keyboard:</b> 1 2 3 or ↓ ↑ →, M for sound.</p>
+  </div>
+  <div class="phone"><img src="img/menu.jpg" alt="The start screen on a phone: the rules, three places and four times of day to pick from"></div>
+</div></section>
+
+<section id="geisha"><div class="wrap">
+  <h2>Four geisha, faster every time</h2>
+  <p>Best of five against each (three wins). Lose a match and the run is over.</p>
+  <div class="grid3 grid4">
+    <div class="card"><div class="num">壱</div><h3>Kikuha</h3><p>The maiko. 92 bpm, a long, early tell. Has habits you can learn.</p></div>
+    <div class="card"><div class="num">弐</div><h3>Mameyū</h3><p>The geiko. 108 bpm, a short, late tell, and she keeps a winning pick.</p></div>
+    <div class="card"><div class="num">参</div><h3>The okāsan</h3><p>124 bpm. She bluffs: a fake tell first, the true one late and brief.</p></div>
+    <div class="card"><div class="num">肆</div><h3>Kotoha</h3><p>The fastest in Gion, 140 bpm. Bluffs twice and reads an early pick almost every time.</p></div>
+  </div>
+  <p style="margin-top:18px;color:var(--muted)">Play in a <b>tea house</b>, on a <b>kawayuka</b> deck over the Kamo river, or on a <b>kabuki</b> stage, in the morning, by day, at sunset or at night.</p>
+</div></section>
+
+<section id="scoring"><div class="wrap two">
+  <div>
+    <h2>Scoring</h2>
+    <table>
+      <tr><td>Round won</td><td>+3</td></tr>
+      <tr><td>Picked on the gold beat</td><td>+1</td></tr>
+      <tr><td>Round lost, or too late</td><td>−1</td></tr>
+      <tr><td>Geisha beaten</td><td>+10</td></tr>
+      <tr><td>Maximum</td><td>88</td></tr>
+    </table>
+  </div>
+  <div>
+    <h2>World top 10</h2>
+    <p>When the run ends, sign it with three letters. No account, no e-mail. Only scores above zero go on the board.</p>
+    <h2 style="margin-top:28px">Play full screen</h2>
+    <p>On a phone, add the game to your Home Screen (Share → <i>Add to Home Screen</i> on iPhone, ⋮ → <i>Install app</i> on Android). It then opens like an app, without the browser bars.</p>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>More from the tea house</h2>
+  <p><a href="https://konpira.4xs.dev">Konpira Fune Fune</a>, the geisha hand game, <a href="https://tosenkyo.4xs.dev">Tōsenkyō</a>, the fan toss, and <a href="https://daruma.4xs.dev">Daruma Otoshi</a>, the block toy. All 4XS games: <a href="https://games.4xs.dev">games.4xs.dev</a>.</p>
+  <p>Enjoyed it? <a href="https://ko-fi.com/pavelk">Buy the geisha a cup of tea on Ko-fi</a>.</p>
+</div></section>
+</main>
+
+<footer><div class="wrap">© 2026 Pavel Kotyza &lt;kotyza@gmail.com&gt; · <a href="https://4xs.dev">4xs.dev</a> · All rights reserved</div></footer>
+<script>
+(function(){var b=document.getElementById('themeBtn'),r=document.documentElement;
+function set(t){r.setAttribute('data-theme',t);b.textContent=t==='dark'?'Light':'Dark';try{localStorage.setItem('tora-docs-theme',t);}catch(e){}}
+set(r.getAttribute('data-theme')||'light');b.onclick=function(){set(r.getAttribute('data-theme')==='dark'?'light':'dark');};})();
+</script>
+</body>
+</html>
