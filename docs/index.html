@@ -59,6 +59,7 @@ section{padding:48px 0;border-top:1px solid var(--line)}
 .card .num{font-family:var(--display);font-size:40px;line-height:1;color:var(--accent)}
 .phone{justify-self:center;width:min(320px,100%);aspect-ratio:390/844;border-radius:34px;overflow:hidden;border:10px solid #1b1512;box-shadow:var(--shadow);background:#000}
 .phone img{width:100%;height:100%;object-fit:cover}
+.phone iframe{background:transparent}
 .hero>*{min-width:0}
 .duo{display:flex;gap:18px;justify-content:center;align-items:flex-start}
 .duo figure{margin:0;flex:1 1 0;max-width:250px;text-align:center}
@@ -97,10 +98,11 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:14px;border-top:1px soli
     </div>
     <p style="font-size:14px;color:var(--muted);margin-top:14px">Phone, tablet or desktop. No install, no account.</p>
   </div>
-  <div class="duo">
-    <figure><div class="phone"><img src="img/win-grandma.jpg" alt="You win: your grandmother with her cane beats her warrior, WIN over you, LOSE over him, +3"></div><figcaption>Win · grandma beats warrior</figcaption></figure>
-    <figure><div class="phone"><img src="img/lose-grandma.jpg" alt="You lose: her tiger beats your grandmother, LOSE over you, WIN over her, −1"></div><figcaption>Lose · her tiger beats your grandma</figcaption></figure>
-  </div>
+  <!-- self-running preview: the real game in ?demo mode (plays by itself, silent, saves nothing); the screenshot shows until it loads -->
+  <a class="phone" href="https://tora.4xs.dev" aria-label="Play Tora tora" style="position:relative;display:block">
+    <img src="img/play.jpg" alt="Her tell: a tiger tail peeks out at the right edge of the gold screen while the beat runs" style="position:absolute;inset:0">
+    <iframe src="https://tora.4xs.dev/?demo" title="Tora tora playing by itself" loading="lazy" tabindex="-1" style="position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none"></iframe>
+  </a>
 </div>
 
 <section id="game"><div class="wrap two">
@@ -124,7 +126,10 @@ footer{padding:28px 0 40px;color:var(--muted);font-size:14px;border-top:1px soli
     <p>Pick too early and she may read you and switch. Pick after the eighth beat and you are too late. Pick on the last, <b>gold</b> beat for a bonus point. The same figure on both sides means the round is played again.</p>
     <p><b>Phone:</b> tap a pose, or on the scene swipe down for the tiger, up for the warrior, hold for the grandmother. <b>Keyboard:</b> 1 2 3 or ↓ ↑ →, M for sound.</p>
   </div>
-  <div class="phone"><img src="img/play.jpg" alt="Her tell: a tiger tail peeks out at the right edge of the gold screen while the beat runs"></div>
+  <div class="duo">
+    <figure><div class="phone"><img src="img/win-grandma.jpg" alt="You win: your grandmother with her cane beats her warrior, WIN over you, LOSE over him, +3"></div><figcaption>Win · grandma beats warrior</figcaption></figure>
+    <figure><div class="phone"><img src="img/lose-grandma.jpg" alt="You lose: her tiger beats your grandmother, LOSE over you, WIN over her, −1"></div><figcaption>Lose · her tiger beats your grandma</figcaption></figure>
+  </div>
 </div></section>
 
 <section id="geisha"><div class="wrap">
